@@ -1,0 +1,43 @@
+{
+  "_sample": "FAKE SAMPLE OFFER - invented company, invented ad, invented register entry.",
+  "url": "https://www.pracuj.pl/praca/mlodszy-specjalista-wsparcia-it,oferta,9000000001",
+  "source": "pracuj",
+  "title": "Junior IT Support Specialist (remote)",
+  "company": "Sample Systems sp. z o.o. (FAKE)",
+  "safety": {
+    "verdict": "OK",
+    "note": "FAKE: register entry 0000000000 shown only as an example",
+    "url": "https://example.org/register/0000000000"
+  },
+  "pay": "6 000–7 000 PLN gross/month (sample)",
+  "contract": "employment contract, full time",
+  "mode": "fully remote, Poland",
+  "deadline": "2027-01-15",
+  "requirements": [
+    {
+      "text": "Windows 10/11 install and setup",
+      "meets": "yes"
+    },
+    {
+      "text": "basic networking (LAN, VPN)",
+      "meets": "partly"
+    },
+    {
+      "text": "Microsoft Intune",
+      "meets": "no"
+    }
+  ],
+  "salary_proposal": "6 300 PLN gross",
+  "why": "first-line support, training provided",
+  "cv": {
+    "profile": "helpdesk",
+    "skills_first": [
+      "Windows",
+      "networks: IP, DNS, DHCP"
+    ],
+    "projects_order": [
+      "automations",
+      "agents"
+    ]
+  }
+}

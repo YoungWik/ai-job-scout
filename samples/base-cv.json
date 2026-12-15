@@ -1,0 +1,19 @@
+{
+  "_note": "SAMPLE - a fictional person. The real system uses the user's own CV file, which is not in this repo.",
+  "name": "Alex Example",
+  "roles": {
+    "helpdesk": "Junior IT support / helpdesk",
+    "tester": "Junior manual tester (QA)",
+    "ai": "Junior AI automation specialist",
+    "it": "Junior IT specialist"
+  },
+  "about": "Builds tools and automations with AI assistants; looking for a first remote IT role.",
+  "skills": ["Claude / Claude Code", "ChatGPT", "prompt writing", "Windows", "networks: IP, DNS, DHCP",
+             "hardware install and setup", "troubleshooting", "Google Apps Script", "Supabase"],
+  "projects": [
+    {"id": "agents", "title": "Job-watch agents", "text": "AI agents that scan job boards and send offers to a chat bot."},
+    {"id": "webapp", "title": "Web app", "text": "A small web app with accounts and subscriptions, built with AI."},
+    {"id": "automations", "title": "Automations", "text": "PDF invoices to a spreadsheet; spreadsheet to CRM over an API."}
+  ],
+  "education": ["Vocational IT school (sample)"]
+}

@@ -1,0 +1,31 @@
+{
+  "_sample": "FAKE SAMPLE OFFER - invented company, invented ad, invented register entry.",
+  "url": "https://www.olx.pl/oferta/praca/praca-zdalna-sample-CID4-IDfake01.html",
+  "source": "olx",
+  "title": "Remote work, easy money (FAKE SCAM SAMPLE)",
+  "company": "Unknown Partner (FAKE)",
+  "safety": {
+    "verdict": "OK",
+    "note": "FAKE: the agent said OK, the rule check overrules it",
+    "url": "https://example.org/none"
+  },
+  "pay": "up to 25 000 PLN (sample)",
+  "contract": "commission",
+  "mode": "remote",
+  "requirements": [
+    {
+      "text": "no experience",
+      "meets": "yes"
+    },
+    {
+      "text": "own bank account",
+      "meets": "yes"
+    },
+    {
+      "text": "phone",
+      "meets": "yes"
+    }
+  ],
+  "salary_proposal": "-",
+  "ad_text": "Zarabiaj w domu! Kontakt tylko przez WhatsApp. Wymagany pakiet startowy 199 zl."
+}

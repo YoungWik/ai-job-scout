@@ -1,0 +1,43 @@
+{
+  "_sample": "FAKE SAMPLE OFFER - invented company, invented ad, invented register entry.",
+  "url": "https://justjoin.it/job-offer/fake-sample-co-junior-ai-automation",
+  "source": "justjoin",
+  "title": "Junior AI Automation Specialist",
+  "company": "Example Automation Ltd (FAKE)",
+  "safety": {
+    "verdict": "OK",
+    "note": "FAKE: official site shown only as an example",
+    "url": "https://example.com/careers"
+  },
+  "pay": "5 500–7 500 PLN net/month B2B (sample)",
+  "contract": "B2B",
+  "mode": "remote, 1 office day a month, Kraków",
+  "requirements": [
+    {
+      "text": "n8n or Make",
+      "meets": "partly"
+    },
+    {
+      "text": "prompt writing for LLMs",
+      "meets": "yes"
+    },
+    {
+      "text": "English B2",
+      "meets": "yes"
+    }
+  ],
+  "salary_proposal": "6 000 PLN net B2B",
+  "why": "AI automation, remote",
+  "cv": {
+    "profile": "ai",
+    "skills_first": [
+      "Claude / Claude Code",
+      "prompt writing"
+    ],
+    "projects_order": [
+      "agents",
+      "automations",
+      "webapp"
+    ]
+  }
+}
