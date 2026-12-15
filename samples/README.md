@@ -1,4 +1,4 @@
-# Sample data: ALL FAKE
+# Sample data: ALL FAKE (links are fake and return 404)
 
 Every file in this folder is invented for the demo. The companies, URLs, ad ids, register numbers,
 salaries and the person in `base-cv.json` do not exist. URLs use the real sites' URL *shapes* only so the

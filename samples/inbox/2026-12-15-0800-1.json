@@ -1,9 +1,9 @@
 {
   "_sample": "FAKE SAMPLE OFFER - invented company, invented ad, invented register entry.",
-  "url": "https://www.pracuj.pl/praca/mlodszy-specjalista-wsparcia-it,oferta,9000000001",
+  "url": "https://www.pracuj.pl/praca/demo-junior-it-support,oferta,9000000001",
   "source": "pracuj",
   "title": "Junior IT Support Specialist (remote)",
-  "company": "Sample Systems sp. z o.o. (FAKE)",
+  "company": "Firma Demo Przykładowa sp. z o.o. (FAKE)",
   "safety": {
     "verdict": "OK",
     "note": "FAKE: register entry 0000000000 shown only as an example",

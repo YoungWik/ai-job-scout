@@ -1,6 +1,6 @@
 """What a button press does. Note what is NOT here: nothing applies to a job or contacts anyone.
 
-✅ Apply  -> the offer is queued in `to-apply.md`. A human submits it later, after seeing the form.
+✅ Apply  -> the offer is queued in `to-apply.md`. It is submitted later in a supervised session, not by this pipeline.
 ❌ Reject -> a REJECTED line in the ledger; the ad never comes back.
 ✏️ Fix    -> the user's next message becomes a correction note for the agent's next run.
 ⏰ Later  -> the offer is shown again on the next run, at most twice; the third time it is dropped.
@@ -37,7 +37,7 @@ class Decisions:
             with q.open("a", encoding="utf-8") as f:
                 f.write(f"| {now:%Y-%m-%d %H:%M} | approved | {offer['title']} | {offer['company']} | {offer['url']} |\n")
             self.ledger.append(offer["url"], "APPROVED", now)
-            return "queued: a human submits it later, after seeing the form"
+            return "queued: submitted later in a supervised session, not by this pipeline"
         if action == "reject":
             self.ledger.append(offer["url"], "REJECTED", now)
             return "rejected: it will not come back"

@@ -1,11 +1,13 @@
 # Scam check: the rulebook
 
 Fake job ads are common on general classifieds sites, and junior candidates are their main target.
-Every offer passes two independent checks before it reaches the user:
+In this showcase every offer passes two checks before it reaches the user:
 
-1. **The AI agent** reads the full ad and verifies the employer (rules below).
-2. **A deterministic rule check** (`scout/safety.py`) scans the ad text for hard red flags and overrules
-   the agent: if a rule fires, the offer is dropped even when the agent said "OK".
+1. **The AI agent** reads the full ad and applies this rulebook, including the employer check (below).
+   The code then rejects any offer without proof of the employer (register link + note).
+2. **A deterministic red-flag check** (`scout/safety.py`) scans the ad text for hard red flags and overrules
+   the agent: if a rule fires, the offer is dropped even when the agent said "OK". This check is an addition
+   of the showcase; it is not yet in the private version.
 
 ## Reject immediately if the ad...
 | Red flag | Why |

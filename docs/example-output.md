@@ -1,13 +1,14 @@
 # Example output (SAMPLE DATA ONLY)
 
 > Everything below was produced by `python -m scout run` on the **fake** offers in `samples/inbox/`.
-> The companies, ads, register entries and salaries are invented. Dry-run mode: nothing was sent anywhere.
+> The companies, ads, register entries and salaries are invented; the links are fake and return 404.
+> Dry-run mode: nothing was sent anywhere.
 
 ## Telegram messages (what the user sees)
 
 ```text
 💼 Junior IT Support Specialist (remote)
-🏢 Sample Systems sp. z o.o. (FAKE) — FAKE: register entry 0000000000 shown only as an example
+🏢 Firma Demo Przykładowa sp. z o.o. (FAKE) — FAKE: register entry 0000000000 shown only as an example
    🔎 https://example.org/register/0000000000
 💰 6 000–7 000 PLN gross/month (sample) · employment contract, full time
 📍 fully remote, Poland
@@ -18,15 +19,15 @@ Requirements:
 ❌ Microsoft Intune
 💡 Salary to put in the form (suggestion): 6 300 PLN gross
 👉 first-line support, training provided
-🔗 https://www.pracuj.pl/praca/mlodszy-specjalista-wsparcia-it,oferta,9000000001
-📄 tailored CV: work/cv/sample-systems-sp-z-o-o-fake-junior-it-support-specia.html
+🔗 https://www.pracuj.pl/praca/demo-junior-it-support,oferta,9000000001
+📄 tailored CV: work/cv/firma-demo-przyk-adowa-sp-z-o-o-fake-junior-it-support-specia.html
 
 Buttons: [✅ Apply] [❌ Reject] [✏️ Fix] [⏰ Later]
 ```
 
 ```text
 💼 Junior AI Automation Specialist
-🏢 Example Automation Ltd (FAKE) — FAKE: official site shown only as an example
+🏢 Demo Automation Example (FAKE) — FAKE: official site shown only as an example
    🔎 https://example.com/careers
 💰 5 500–7 500 PLN net/month B2B (sample) · B2B
 📍 remote, 1 office day a month, Kraków
@@ -37,7 +38,7 @@ Requirements:
 💡 Salary to put in the form (suggestion): 6 000 PLN net B2B
 👉 AI automation, remote
 🔗 https://justjoin.it/job-offer/fake-sample-co-junior-ai-automation
-📄 tailored CV: work/cv/example-automation-ltd-fake-junior-ai-automation-spe.html
+📄 tailored CV: work/cv/demo-automation-example-fake-junior-ai-automation-spe.html
 
 Buttons: [✅ Apply] [❌ Reject] [✏️ Fix] [⏰ Later]
 ```
@@ -45,9 +46,9 @@ Buttons: [✅ Apply] [❌ Reject] [✏️ Fix] [⏰ Later]
 ## Ledger `work/seen.md`
 
 ```text
-2026-12-15 16:58 | SHOWN | https://www.pracuj.pl/praca/mlodszy-specjalista-wsparcia-it,oferta,9000000001
-2026-12-15 16:58 | SHOWN | https://justjoin.it/job-offer/fake-sample-co-junior-ai-automation
-2026-12-15 16:58 | REJECTED: asks the candidate for money, contact moved to a messenger, earn-from-home bait | https://www.olx.pl/oferta/praca/praca-zdalna-sample-CID4-IDfake01.html
+2026-12-15 17:13 | SHOWN | https://www.pracuj.pl/praca/demo-junior-it-support,oferta,9000000001
+2026-12-15 17:13 | SHOWN | https://justjoin.it/job-offer/fake-sample-co-junior-ai-automation
+2026-12-15 17:13 | REJECTED: asks the candidate for money, contact moved to a messenger, earn-from-home bait | https://www.olx.pl/oferta/praca/praca-zdalna-sample-CID4-IDfake01.html
 ```
 
 ## Run result
